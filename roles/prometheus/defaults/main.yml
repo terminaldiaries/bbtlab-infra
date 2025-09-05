@@ -1,0 +1,12 @@
+---
+prometheus_version: "2.53.0"
+prometheus_user: prometheus
+prometheus_group: prometheus
+prometheus_install_dir: /opt/prometheus
+prometheus_data_dir: /var/lib/prometheus
+prometheus_config_dir: /etc/prometheus
+prometheus_port: 9090
+
+# Replace with the java application's hostname or IP
+java_app_host: "192.168.16.40"
+java_app_port: 8080

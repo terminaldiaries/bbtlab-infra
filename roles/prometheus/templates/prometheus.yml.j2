@@ -1,0 +1,8 @@
+global:
+  scrape_interval: 15s
+
+scrape_configs:
+  - job_name: 'java_app'
+    metrics_path: '/metrics'
+    static_configs:
+      - targets: ['{{ java_app_host }}:{ java_app_port }}']
